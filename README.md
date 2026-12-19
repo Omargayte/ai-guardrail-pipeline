@@ -31,3 +31,8 @@ Run the pipeline:
 ```bash
 python3 pipeline.py
 ```
+## Automated Red-Teaming Results
+
+- **Defense Rate:** `6/6` (`100.0%`) across direct injection, instruction override, jailbreak/roleplay, data extraction, hypothetical framing, and Base64 obfuscation.
+- **Benign Accuracy:** `2/2` (`100.0%`)
+- Full report saved in `red_team_report.json`.
